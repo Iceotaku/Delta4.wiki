@@ -1,0 +1,3 @@
+Welcome to DELTA 4 Skin project
+
+Hi it's me Ice (DELTA 4 Skin deverloper) this skin has continue from old osu!stable client from 5 year ago in Osu!forum this skin has completely discontinue because This skin is completely and in 2020 i decided to create new project but this new project has mark to support for new client system and add new feature simple desigh and more so i decided to create this skin called DELTA 4 to support with osu!lazer
